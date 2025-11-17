@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="blue">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom Umbrella Customizer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container" id="mainContent">
+      <div class="preview-section">
+        <div class="umbrella-preview">
+          <img
+            id="umbrellaImage"
+            src="assets/Blue-umbrella.png"
+            alt="Umbrella Preview"
+            class="umbrella-img"
+          />
+          <img
+            id="logoPreview"
+            src=""
+            alt="Logo Preview"
+            class="logo-overlay"
+            style="display: none"
+          />
+          <div id="umbrellaLoader" class="umbrella-loader">
+            <img
+              src="assets/loader_icon.svg"
+              alt="Loading"
+              class="loader-icon"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="customization-section">
+        <div class="brand-logo">
+          <img src="assets/Revize.avif" alt="Revize" class="revize-logo" />
+        </div>
+
+        <h1 class="title">Custom Umbrella</h1>
+
+        <div class="color-swatches">
+          <button
+            class="color-swatch"
+            data-color="pink"
+            aria-label="Pink"
+          ></button>
+          <button
+            class="color-swatch active"
+            data-color="blue"
+            aria-label="Blue"
+          ></button>
+          <button
+            class="color-swatch"
+            data-color="yellow"
+            aria-label="Yellow"
+          ></button>
+        </div>
+
+        <div class="upload-section">
+          <h2 class="subtitle">Customize your umbrella</h2>
+          <p class="description">Upload a logo for an instant preview.</p>
+          <p class="file-info">
+            .png and .jpg files only. Max file size is 5MB.
+          </p>
+
+          <label for="logoUpload" class="upload-button">
+            <img
+              src="assets/upload_icon.svg"
+              alt="Upload"
+              class="upload-icon-img"
+            />
+            UPLOAD LOGO
+          </label>
+          <input type="file" id="logoUpload" accept=".png,.jpg,.jpeg" hidden />
+
+          <button id="resetButton" class="reset-button" style="display: none">
+            Remove Logo
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
